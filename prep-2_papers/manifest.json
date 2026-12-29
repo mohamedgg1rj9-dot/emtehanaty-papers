@@ -1,0 +1,185 @@
+{
+ "batch": "prep-2_papers",
+ "built_at": "2026-12-29",
+ "count": 6,
+ "items": [
+  {
+   "filename": "prep-2_math_2026_paper_الترم-الأول_المنوفية.pdf",
+   "_src": "/workspace/arc/out/prep-2_math_2026_الترم-الأول_المنوفية.pdf",
+   "grade": "prep-2",
+   "subject": "math",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنوفية",
+   "administration": "إدارة شبين الكوم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_885.html",
+   "source_title": "امتحان الرياضيات للصف الثاني الإعدادي الفصل الدراسي الأول 2026 إدارة شبين الكوم التعليمية",
+   "confidence": "high",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     762,
+     752,
+     768,
+     768,
+     754
+    ],
+    "effective_dpi_a4": [
+     92,
+     91,
+     93,
+     93,
+     91
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 561535,
+   "notes": "Header names محافظة المنوفية: اختبار نصف العام للفصل الدراسي الأول 2025/2026، الصف الثاني الإعدادي، نموذج (١)، الاختبار في صفحتين. 5 pages across the published forms; no duplicate pages (pixel-checked). Newest paper in this batch."
+  },
+  {
+   "filename": "prep-2_science_2025_paper_الترم-الثاني_دمياط.pdf",
+   "_src": "/workspace/arc/out/prep-2_science_2025_الترم-الثاني_دمياط.pdf",
+   "grade": "prep-2",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "دمياط",
+   "administration": "إدارة الروضة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_23.html",
+   "source_title": "امتحان العلوم + نموذج الإجابة للصف الثاني الإعدادي الترم الثاني 2025 إدارة الروضة التعليمية بدمياط",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 188675,
+   "notes": "Header names مديرية التربية والتعليم بدمياط: اختبار نهاية الفصل الدراسي الثاني 2024/2025، الدور الأول مايو 2025، الصف الثاني الإعدادي. Clean scan. Article title promises a model answer; no answer pages were published."
+  },
+  {
+   "filename": "prep-2_english_2025_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-2_english_2025_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-2",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "إدارة ديروط التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_20.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الثاني الإعدادي الترم الأول 2025 إدارة ديروط التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     898,
+     912
+    ],
+    "effective_dpi_a4": [
+     109,
+     110
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 252172,
+   "notes": "Header names Assiut Governorate / Dairut Educational Directorate in English: English First Term Exam 2025, 2024/2025, Second Year Prep, form (A), الورقة الأولى والثانية. Clean scan."
+  },
+  {
+   "filename": "prep-2_algebra_2024_paper_الترم-الثاني_المنيا.pdf",
+   "_src": "/workspace/arc/out/prep-2_algebra_2024_الترم-الثاني_المنيا.pdf",
+   "grade": "prep-2",
+   "subject": "algebra",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "المنيا",
+   "administration": "إدارة ملوي التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_81.html",
+   "source_title": "امتحان الجبر و الإحصاء + نموذج الإجابة للصف الثاني الإعدادي الترم الثاني 2024 إدارة ملوي التعليمية",
+   "confidence": "high",
+   "pages": 1,
+   "resolution": {
+    "source_px_width": [
+     1078
+    ],
+    "effective_dpi_a4": [
+     130
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 211244,
+   "notes": "Header names مديرية التربية والتعليم بالمنيا: امتحان الفصل الدراسي الثاني 2023/2024، نموذج صباحي (٢)، الصف الثاني الإعدادي، المادة الجبر والإحصاء. Single complete page (ends with انتهت الأسئلة). Article title promises a model answer; no answer pages were published."
+  },
+  {
+   "filename": "prep-2_algebra_2024_paper_الترم-الأول_أسوان.pdf",
+   "_src": "/workspace/arc/out/prep-2_algebra_2024_الترم-الأول_أسوان.pdf",
+   "grade": "prep-2",
+   "subject": "algebra",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسوان",
+   "administration": "إدارة كوم أمبو التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_916.html",
+   "source_title": "امتحان الجبر و الإحصاء للصف الثانى الإعدادى الترم الأول 2024 محافظة أسوان",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     932,
+     981
+    ],
+    "effective_dpi_a4": [
+     113,
+     119
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 373072,
+   "notes": "Header names محافظة أسوان + مديرية التربية والتعليم بأسوان + إدارة كوم أمبو: امتحان الفصل الدراسي الأول 2024، الصف الثاني الإعدادي، جبر وإحصاء (صباحي). Clean scan, 2 pages."
+  },
+  {
+   "filename": "prep-2_science_2024_paper_الترم-الأول_بني-سويف.pdf",
+   "_src": "/workspace/arc/out/prep-2_science_2024_الترم-الأول_بني-سويف.pdf",
+   "grade": "prep-2",
+   "subject": "science",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "بني-سويف",
+   "administration": "إدارة ببا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_70.html",
+   "source_title": "امتحان العلوم للصف الثانى الاعدادى الترم الاول 2024 إدارة ببا التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1093,
+     1083
+    ],
+    "effective_dpi_a4": [
+     132,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 530573,
+   "notes": "Header: إدارة ببا التعليمية، توجيه العلوم، نموذج رقم (٥)، امتحان الفصل الدراسي الأول 2023/2024، الصف الثاني الإعدادي. Governorate derived from administration (ببا is in بني سويف, verified). Official stamp overlaps part of the header."
+  }
+ ]
+}

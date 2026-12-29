@@ -1,0 +1,44 @@
+{
+ "batch": "prep_papers_g",
+ "built_at": "2026-12-29",
+ "count": 1,
+ "items": [
+  {
+   "filename": "prep-3_science_2026_paper_الترم-الأول_البحيرة.pdf",
+   "_src": "/workspace/arc/out/prep-3_science_2026_الترم-الأول_البحيرة.pdf",
+   "grade": "prep-3",
+   "subject": "science",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "البحيرة",
+   "administration": "مديرية التربية والتعليم بالبحيرة",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_355.html",
+   "source_title": "امتحان العلوم محافظة البحيرة + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 6,
+   "resolution": {
+    "source_px_width": [
+     724,
+     648,
+     752,
+     744,
+     776,
+     736
+    ],
+    "effective_dpi_a4": [
+     88,
+     78,
+     91,
+     90,
+     94,
+     89
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 504091,
+   "notes": "Header: محافظة البحيرة، امتحان الشهادة الاعدادية العامة، الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦، العلوم. 6 pages, clean, no watermark or tutor branding. The article also carries a نموذج إجابة مقترح (a proposed answer, not an official model); it was not used."
+  }
+ ]
+}

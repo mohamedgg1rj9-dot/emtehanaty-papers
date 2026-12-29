@@ -1,0 +1,36 @@
+{
+ "batch": "primary-3_papers",
+ "built_at": "2026-12-29",
+ "count": 1,
+ "items": [
+  {
+   "filename": "primary-3_arabic_2025_paper_الترم-الثاني_سوهاج.pdf",
+   "_src": "/workspace/arc/out/primary-3_arabic_2025_الترم-الثاني_سوهاج.pdf",
+   "grade": "primary-3",
+   "subject": "arabic",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "سوهاج",
+   "administration": "",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_50.html",
+   "source_title": "امتحان اللغة العربية للصف الثالث الابتدائي الفصل الدراسي الثاني 2025 محافظة سوهاج",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     715,
+     692
+    ],
+    "effective_dpi_a4": [
+     86,
+     84
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 319852,
+   "notes": "Header: المادة اللغة العربية والخط، الصف الثالث الابتدائي، الزمن ساعة ونصف، امتحان الفصل الدراسي الثاني مايو ٢٠٢٥ نموذج [١]. The header's إدارة and مدرسة fields are left blank on this sheet, so the governorate comes from the article title (محافظة سوهاج); a heavy official stamp smudges a band across the page but the questions stay legible."
+  }
+ ]
+}

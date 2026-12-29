@@ -1,0 +1,100 @@
+{
+ "batch": "prep_papers_f",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "prep-3_algebra_2026_paper_الترم-الأول_سوهاج.pdf",
+   "_src": "/workspace/arc/out/prep-3_algebra_2026_الترم-الأول_سوهاج.pdf",
+   "grade": "prep-3",
+   "subject": "algebra",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "سوهاج",
+   "administration": "مديرية التربية والتعليم بسوهاج",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_889.html",
+   "source_title": "امتحان الجبر والإحصاء محافظة سوهاج للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     690,
+     642
+    ],
+    "effective_dpi_a4": [
+     83,
+     78
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 196952,
+   "notes": "Header: محافظة سوهاج، مديرية التربية والتعليم، امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي العام (الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦)، المادة الجبر والإحصاء، نموذج (ب)، الزمن ساعتان. 2 pages, ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "prep-3_algebra_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/prep-3_algebra_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "prep-3",
+   "subject": "algebra",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "مديرية التربية والتعليم بالدقهلية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_777.html",
+   "source_title": "امتحان الجبر والإحصاء محافظة الدقهلية للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1178,
+     1178,
+     1178,
+     1178
+    ],
+    "effective_dpi_a4": [
+     142,
+     142,
+     142,
+     142
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 604763,
+   "notes": "Header: امتحان الشهادة الإعدادية لمديرية التربية والتعليم، الصف الثالث الإعدادي، مادة الجبر والإحصاء، الفصل الدراسي الأول يناير ٢٠٢٦، نموذج (د). The header does not print the governorate name; الدقهلية comes from the article. Subject, grade, year and term are all on the sheet. 4 pages."
+  },
+  {
+   "filename": "prep-3_algebra_2026_paper_الترم-الأول_الإسماعيلية.pdf",
+   "_src": "/workspace/arc/out/prep-3_algebra_2026_الترم-الأول_الإسماعيلية.pdf",
+   "grade": "prep-3",
+   "subject": "algebra",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "مديرية التربية والتعليم بالإسماعيلية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_880.html",
+   "source_title": "امتحان الجبر والإحصاء محافظة الإسماعيلية للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     939,
+     844,
+     935
+    ],
+    "effective_dpi_a4": [
+     114,
+     102,
+     113
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 385083,
+   "notes": "Header: امتحان الشهادة الإعدادية العام الدراسي ٢٠٢٥/٢٠٢٦ الفصل الدراسي الأول، المادة الجبر والإحصاء. The header carries no governorate line; الإسماعيلية comes from the article. 3 pages, ends with انتهت الأسئلة."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "batch": "sec-2_papers_b",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "sec-2_history_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-2_history_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-2",
+   "subject": "history",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة شربين التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_900.html",
+   "source_title": "امتحان التاريخ بالإجابات للصف الثاني الثانوي الفصل الدراسي الأول 2026 إدارة شربين التعليمية",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     672,
+     630,
+     682
+    ],
+    "effective_dpi_a4": [
+     81,
+     76,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 276972,
+   "notes": "Header: التاريخ، الصف الثاني الثانوي، نموذج (ب)، الفصل الدراسي الأول يناير ٢٠٢٦ م. The header carries no governorate line, so the administration comes from the article; grade, subject, year and term are all on the sheet. The article's fourth image is the model answer key and was dropped, so this is the 3 question pages only."
+  },
+  {
+   "filename": "sec-2_english_2025_paper_الترم-الثاني_الشرقية.pdf",
+   "_src": "/workspace/arc/out/sec-2_english_2025_الترم-الثاني_الشرقية.pdf",
+   "grade": "sec-2",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الشرقية",
+   "administration": "إدارة فاقوس التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_66.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الثاني الثانوي الترم الثاني 2025 إدارة فاقوس التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1420,
+     1410,
+     1359,
+     1298
+    ],
+    "effective_dpi_a4": [
+     172,
+     171,
+     164,
+     157
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 963052,
+   "notes": "Header: Sharkia Educational Directorate، Fakous Educational Directorate، English Supervision، Second Term Exam May 2025، Second Year، Date 22/5/2025، Time allowed 3 Hours. 4 pages, complete through the Writing section."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الإسماعيلية.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الإسماعيلية.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "إدارة الإسماعيلية التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_845.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى صباحى ترم أول 2024 إدارة الإسماعيلية التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 508949,
+   "notes": "Header: محافظة الاسماعيلية، مديرية التربية والتعليم، توجيه العلوم، امتحان الاحياء للصف الثاني الثانوي، الفصل الدراسي الأول للعام ٢٠٢٤، المادة أحياء، الزمن ساعتان. 3 pages. This is the صباحي sitting; the same administration also published مسائي and منازل sittings of the same exam, which are separate papers and are not in this file."
+  }
+ ]
+}

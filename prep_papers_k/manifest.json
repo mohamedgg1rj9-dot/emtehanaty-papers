@@ -1,0 +1,129 @@
+{
+ "batch": "prep_papers_k",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "prep-3_social_2026_paper_الترم-الأول_الإسماعيلية.pdf",
+   "_src": "/workspace/arc/out/prep-3_social_2026_الترم-الأول_الإسماعيلية.pdf",
+   "grade": "prep-3",
+   "subject": "social",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "مديرية التربية والتعليم بالإسماعيلية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_871.html",
+   "source_title": "امتحان الدراسات محافظة الإسماعيلية + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     681,
+     649,
+     679
+    ],
+    "effective_dpi_a4": [
+     82,
+     78,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 335111,
+   "notes": "Header on every page: محافظة الإسماعيلية، امتحان شهادة إتمام مرحلة التعليم الأساسي (العام)، الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، الدراسات الاجتماعية، (ز). 3 pages, printed questions only, no handwriting."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_الغربية.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_الغربية.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الغربية",
+   "administration": "El Gharbia Educational Directorate",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_79.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الغربية للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     716,
+     716
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 285657,
+   "notes": "English header naming El Gharbia Governorate and Directorate, Third Year Preparatory Examination, First Term, Year 2024/2025 (first term of the 2024/2025 year, sat January 2025). 2 pages."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_سوهاج.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_سوهاج.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "سوهاج",
+   "administration": "مديرية التربية والتعليم بسوهاج",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_23.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة سوهاج للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 198772,
+   "notes": "Header: محافظة سوهاج، مديرية التربية والتعليم، امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي العام، الفصل الدراسي الأول ٢٠٢٥ م، اللغة الإنجليزية، نموذج (أ). 2 pages. Page 2 carries a small publisher graphic and a circled 30 in the right margin, covering no question."
+  },
+  {
+   "filename": "prep-3_science_2025_paper_الترم-الثاني_السويس.pdf",
+   "_src": "/workspace/arc/out/prep-3_science_2025_الترم-الثاني_السويس.pdf",
+   "grade": "prep-3",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "السويس",
+   "administration": "مديرية السويس التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_96.html",
+   "source_title": "امتحان العلوم للصف الثالث الإعدادي الترم الثاني 2025 محافظة السويس",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1021,
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     123,
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 518772,
+   "notes": "Header: مديرية السويس التعليمية، امتحان الشهادة الإعدادية العامة، الفصل الدراسي الثاني ٢٠٢٥، المادة العلوم، الزمن ساعتان، الامتحان في ٤ صفحات. All 4 pages present and printed, no handwriting. A courier barcode sticker sits in the blank space on page 2, over no question."
+  }
+ ]
+}

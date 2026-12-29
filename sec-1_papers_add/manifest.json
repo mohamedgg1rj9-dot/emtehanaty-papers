@@ -1,0 +1,40 @@
+{
+ "batch": "sec-1_papers_add",
+ "built_at": "2026-12-29",
+ "count": 1,
+ "items": [
+  {
+   "filename": "sec-1_math_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-1_math_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-1",
+   "subject": "math",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة أجا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_613.html",
+   "source_title": "امتحان الرياضيات للصف الأول الثانوي الفصل الدراسي الأول 2026 إدارة أجا التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1190,
+     1190,
+     1190,
+     1190
+    ],
+    "effective_dpi_a4": [
+     144,
+     144,
+     144,
+     144
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 709613,
+   "notes": "Official ministry form: جمهورية مصر العربية / وزارة التربية والتعليم / إدارة أجا التعليمية / توجيه الرياضيات / امتحانات النقل ٢٠٢٥/٢٠٢٦ / الصف الأول الثانوي / نموذج (١) / الفصل الدراسي الأول يناير ٢٠٢٦ / الزمن ثلاث ساعات / الأسئلة في ثلاث صفحات. The lower part of page 2 carries the sheet's own diagonal 'ممنوع الكتابة في هذا الجزء' banner, which is printed on the page, not an inserted advertisement; nothing cropped."
+  }
+ ]
+}

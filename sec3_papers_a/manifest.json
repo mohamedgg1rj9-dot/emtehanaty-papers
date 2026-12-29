@@ -1,0 +1,44 @@
+{
+ "batch": "sec3_papers_a",
+ "built_at": "2026-12-29",
+ "count": 1,
+ "items": [
+  {
+   "filename": "sec-3_arabic_2026_paper_الترم-الأول_الشرقية-كفر-صقر.pdf",
+   "_src": "/workspace/arc/out/sec-3_arabic_2026_الترم-الأول_الشرقية-كفر-صقر.pdf",
+   "grade": "sec-3",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الشرقية",
+   "administration": "إدارة كفر صقر التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_97.html",
+   "source_title": "امتحان اللغة العربية + نموذج الإجابة للصف الثاني الثانوي الترم الأول 2026  إدارة كفر صقر التعليمية",
+   "confidence": "high",
+   "pages": 6,
+   "resolution": {
+    "source_px_width": [
+     1448,
+     1448,
+     1448,
+     1448,
+     1448,
+     1448
+    ],
+    "effective_dpi_a4": [
+     175,
+     175,
+     175,
+     175,
+     175,
+     175
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1881549,
+   "notes": "The sheet's own header says الصف الثالث الثانوي, مادة اللغة العربية (أ), محافظة الشرقية, إدارة كفر صقر التعليمية, توجيه اللغة العربية, امتحان الفصل الدراسي الأول يناير ٢٠٢٦, الزمن ثلاث ساعات, العدد (٦) ورقات. The article's title calls it الثاني الثانوي; the sheet is the authority, so it is filed as sec-3 and the mismatch is flagged. 6 pages, printed only, matching the stated page count."
+  }
+ ]
+}

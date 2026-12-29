@@ -1,0 +1,94 @@
+{
+ "batch": "prep_papers_m",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "prep-3_science_2025_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-3_science_2025_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-3",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "مديرية التربية والتعليم بأسيوط",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_30.html",
+   "source_title": "امتحان العلوم محافظة أسيوط + نموذج الإجابة للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     720,
+     650
+    ],
+    "effective_dpi_a4": [
+     87,
+     79
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 196272,
+   "notes": "Header: محافظة أسيوط، مديرية التربية والتعليم، امتحان شهادة إتمام الدراسة لمرحلة التعليم الأساسي (الإعدادية العامة)، الفصل الدراسي الأول للعام الدراسي ٢٠٢٤/٢٠٢٥ م، المادة العلوم، الزمن ساعتان. 2 pages, printed only."
+  },
+  {
+   "filename": "prep-3_algebra_2025_paper_الترم-الثاني_المنوفية.pdf",
+   "_src": "/workspace/arc/out/prep-3_algebra_2025_الترم-الثاني_المنوفية.pdf",
+   "grade": "prep-3",
+   "subject": "algebra",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "المنوفية",
+   "administration": "مديرية التربية والتعليم بالمنوفية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_48.html",
+   "source_title": "امتحان الجبر و الاحتمال للصف الثالث الإعدادي الترم الثاني 2025 محافظة المنوفية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     716,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 161819,
+   "notes": "Header: محافظة المنوفية، مديرية التربية والتعليم، امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي، المادة الجبر والإحصاء، مايو ٢٠٢٥، الزمن ساعتان، الأسئلة في صفحة واحدة. 2 pages present and printed, second page ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "prep-3_geometry_2025_paper_الترم-الأول_القاهرة.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2025_الترم-الأول_القاهرة.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "القاهرة",
+   "administration": "مديرية التربية والتعليم بالقاهرة",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_84.html",
+   "source_title": "امتحان الهندسة محافظة القاهرة للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     880,
+     680
+    ],
+    "effective_dpi_a4": [
+     106,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 118764,
+   "notes": "Header: محافظة القاهرة، مديرية التربية والتعليم، امتحان شهادة إتمام مرحلة التعليم الأساسي العام، للعام الدراسي ٢٠٢٤-٢٠٢٥، الفصل الدراسي الأول، المادة الهندسة، الأسئلة في صفحة واحدة. The file keeps the single printed page; the article's second image is a handwritten solution sheet and was cut."
+  }
+ ]
+}

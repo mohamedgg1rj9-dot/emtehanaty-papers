@@ -1,0 +1,158 @@
+{
+ "batch": "sec-1_papers",
+ "built_at": "2026-12-29",
+ "count": 5,
+ "items": [
+  {
+   "filename": "sec-1_math_2026_paper_الترم-الأول_الشرقية.pdf",
+   "_src": "/workspace/arc/out/sec-1_math_2026_الترم-الأول_الشرقية.pdf",
+   "grade": "sec-1",
+   "subject": "math",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الشرقية",
+   "administration": "إدارة فاقوس التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_315.html",
+   "source_title": "امتحان الرياضيات للصف الأول الثانوي الفصل الدراسي الأول 2026 إدارة فاقوس التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1241,
+     1241,
+     1241
+    ],
+    "effective_dpi_a4": [
+     150,
+     150,
+     150
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 550111,
+   "notes": "Header: محافظة الشرقية، إدارة فاقوس التعليمية، توجيه الرياضيات، المادة رياضيات عامة، الصف الأول الثانوي، امتحان نصف العام ٢٠٢٥/٢٠٢٦، نموذج أ، الزمن ٣ ساعات. Clean scan, 3 pages."
+  },
+  {
+   "filename": "sec-1_history_2026_paper_الترم-الأول_الشرقية.pdf",
+   "_src": "/workspace/arc/out/sec-1_history_2026_الترم-الأول_الشرقية.pdf",
+   "grade": "sec-1",
+   "subject": "history",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الشرقية",
+   "administration": "إدارة أولاد صقر التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_755.html",
+   "source_title": "امتحان التاريخ + نموذج الإجابة الرسمي للصف الأول الثانوي الترم الأول 2026 إدارة أولاد صقر التعليمية",
+   "confidence": "high",
+   "pages": 1,
+   "resolution": {
+    "source_px_width": [
+     720
+    ],
+    "effective_dpi_a4": [
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 101236,
+   "notes": "Header: إدارة أولاد صقر التعليمية، توجيه الدراسات الاجتماعية، المادة تاريخ، امتحان الفصل الدراسي الأول للصف الأول الثانوي ٢٠٢٥/٢٠٢٦، نموذج (أ)، الزمن ساعة ونصف. Single complete page. The article's official answer model was not published as separate page images."
+  },
+  {
+   "filename": "sec-1_english_2026_paper_الترم-الأول_المنيا.pdf",
+   "_src": "/workspace/arc/out/sec-1_english_2026_الترم-الأول_المنيا.pdf",
+   "grade": "sec-1",
+   "subject": "english",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنيا",
+   "administration": "إدارة سمالوط التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_772.html",
+   "source_title": "امتحان اللغة الإنجليزية + نموذج الإجابة الرسمي للصف الأول الثانوي الترم الأول 2026 إدارة سمالوط التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1204,
+     1204,
+     1204,
+     1204
+    ],
+    "effective_dpi_a4": [
+     146,
+     146,
+     146,
+     146
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1125013,
+   "notes": "Header: Samalout Administration 2025-2026, English Supervision, End of 1st Semester Exam, 1st General Secondary Schools, Time allowed 2½ hours, Sample A. Clean scan, 4 pages."
+  },
+  {
+   "filename": "sec-1_science_2026_paper_الترم-الأول_الفيوم.pdf",
+   "_src": "/workspace/arc/out/sec-1_science_2026_الترم-الأول_الفيوم.pdf",
+   "grade": "sec-1",
+   "subject": "science",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الفيوم",
+   "administration": "مديرية التربية والتعليم بالفيوم",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_17.html",
+   "source_title": "امتحان العلوم المتكاملة بالإجابات للصف الأول الثانوي الترم الأول 2026 مديرية الفيوم التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1210,
+     1220
+    ],
+    "effective_dpi_a4": [
+     146,
+     148
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 479426,
+   "notes": "Header: علوم متكاملة، اختبار الصف الأول الثانوي عام، الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، نموذج (أ). The sheet names no authority; the governorate comes from the article title. Subject is العلوم المتكاملة, filed under science."
+  },
+  {
+   "filename": "sec-1_english_2026_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/sec-1_english_2026_الترم-الأول_أسيوط.pdf",
+   "grade": "sec-1",
+   "subject": "english",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "إدارة أسيوط التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_189.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الأول الثانوي الترم الأول 2026 إدارة أسيوط التعليمية",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 577645,
+   "notes": "Page 1 carries the exam line only (امتحان اللغة الانجليزية لغة أولى للصف الأول الثانوي، الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦، نموذج [أ]) with no authority block above it, so grade, subject, year and term are readable on the document but the administration is not; governorate comes from the article. 3 pages."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "batch": "sec-2_papers_c",
+ "built_at": "2026-12-29",
+ "count": 7,
+ "items": [
+  {
+   "filename": "sec-2_physics_2024_paper_الترم-الأول_جنوب-سيناء.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2024_الترم-الأول_جنوب-سيناء.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "جنوب سيناء",
+   "administration": "إدارة جنوب سيناء التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_447.html",
+   "source_title": "امتحان الفيزياء للصف الثانى الثانوى الترم الاول 2024 إدارة جنوب سيناء التعليمية",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     635,
+     572,
+     615,
+     572
+    ],
+    "effective_dpi_a4": [
+     77,
+     69,
+     74,
+     69
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 187904,
+   "notes": "Header: محافظة جنوب سيناء، مديرية التربية والتعليم، توجيه الفيزياء، المادة فيزياء، الصف الثانى الثانوى، الفصل الدراسى الاول ٢٠٢٣/٢٠٢٤ م. 4 pages. Pages 2-4 are a lighter, lower-contrast scan of the continuation; legible at native size but the weakest scan in this batch."
+  },
+  {
+   "filename": "sec-2_physics_2024_paper_الترم-الأول_الغربية.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2024_الترم-الأول_الغربية.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الغربية",
+   "administration": "إدارة شرق المحلة الكبرى التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_566.html",
+   "source_title": "امتحان الفيزياء للصف الثانى الثانوى الترم الاول 2024 إدارة شرق المحلة الكبرى التعليمية",
+   "confidence": "high",
+   "pages": 1,
+   "resolution": {
+    "source_px_width": [
+     678
+    ],
+    "effective_dpi_a4": [
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 121737,
+   "notes": "Header: مديرية التربية والتعليم بالغربية، ادارة شرق المحلة الكبرى التعليمية، توجيه العلوم (الفيزياء)، اختبار الفصل الدراسى الاول، الصف الثاني (منازل وباقي التابعين)، الزمن ساعتان. One page, ends with انتهت الأسئلة. This is the منازل sitting. The article's second image is a typed model answer and was excluded; say if you want typed models like it filed as kind=answer."
+  },
+  {
+   "filename": "sec-2_physics_2024_paper_الترم-الأول_البحيرة.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2024_الترم-الأول_البحيرة.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "البحيرة",
+   "administration": "إدارة كوم حمادة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_79.html",
+   "source_title": "امتحان الفيزياء للصف الثانى الثانوى الترم الاول 2024 إدارة كوم حماده التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     711,
+     713,
+     713,
+     713
+    ],
+    "effective_dpi_a4": [
+     86,
+     86,
+     86,
+     86
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 398171,
+   "notes": "Header: محافظة البحيرة، ادارة كوم حمادة التعليمية، توجيه الفيزياء، امتحان الفصل الدراسى الاول ٢٠٢٣/٢٠٢٤، الصف الثاني الثانوى، المادة فيزياء، الزمن ساعتان. 4 pages, clean."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الإسماعيلية-صباحي.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الإسماعيلية-صباحي.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "إدارة الإسماعيلية التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_845.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى صباحى ترم أول 2024 إدارة الإسماعيلية التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 508949,
+   "notes": "The صباحي sitting. Same file as the sec-2_papers_b biology file, renamed with its sitting so the three sittings sit together. Header: محافظة الاسماعيلية، مديرية التربية والتعليم، توجيه العلوم، امتحان الاحياء للصف الثاني الثانوي، الفصل الدراسي الأول للعام ٢٠٢٤. 3 pages."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الإسماعيلية-مسائي.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الإسماعيلية-مسائي.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "إدارة الإسماعيلية التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_153.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى مسائى ترم أول 2024 إدارة الإسماعيلية التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 382871,
+   "notes": "The مسائي sitting, a different paper from the صباحي one. Header: محافظة الاسماعيلية، مديرية التربية والتعليم، توجيه العلوم، امتحان الاحياء للصف الثاني الثانوي، الفصل الأول للعام ٢٠٢٤. 2 pages, ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الإسماعيلية-منازل.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الإسماعيلية-منازل.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "إدارة الإسماعيلية التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_263.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى منازل ترم أول 2024 إدارة الإسماعيلية التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 513949,
+   "notes": "The منازل sitting, a third distinct paper. Header: محافظة الاسماعيلية، مديرية التربية والتعليم، توجيه العلوم، امتحان الاحياء للصف الثاني الثانوي، الفصل الدراسي الأول لعام ٢٠٢٤، لطلاب منازل. 3 pages."
+  },
+  {
+   "filename": "sec-2_math-applied_2024_paper_الترم-الأول_الفيوم.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-applied_2024_الترم-الأول_الفيوم.pdf",
+   "grade": "sec-2",
+   "subject": "math-applied",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الفيوم",
+   "administration": "إدارة الفيوم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_273.html",
+   "source_title": "امتحان الرياضيات التطبيقية علمي للصف الثانى الثانوى ترم اول 2024 ادارة الفيوم التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     921,
+     922,
+     922,
+     922
+    ],
+    "effective_dpi_a4": [
+     111,
+     112,
+     112,
+     112
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 319695,
+   "notes": "Header: محافظة الفيوم، مديرية التربية والتعليم، توجيه الرياضيات، امتحان الصف الثاني الثانوي للعام الدراسي ٢٠٢٣/٢٠٢٤ (الفصل الدراسي الأول)، المادة تطبيقات الرياضيات (للقسم العلمي). 4 pages. Each page carries the source's round page-number badge at the edge, decorative."
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "batch": "prep_papers_i",
+ "built_at": "2026-12-29",
+ "count": 2,
+ "items": [
+  {
+   "filename": "prep-3_science_2026_paper_الترم-الأول_سوهاج.pdf",
+   "_src": "/workspace/arc/out/prep-3_science_2026_الترم-الأول_سوهاج.pdf",
+   "grade": "prep-3",
+   "subject": "science",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "سوهاج",
+   "administration": "مديرية التربية والتعليم بسوهاج",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_996.html",
+   "source_title": "امتحان العلوم محافظة سوهاج + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     705,
+     705,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     85,
+     85,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 354007,
+   "notes": "Header: امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي العام، الفصل الدراسي الأول ٢٠٢٦ م، العلوم، نموذج (١). No governorate line on the sheet; سوهاج comes from the article. 5 pages, ends with انتهت الأسئلة. The article's proposed answer model was not used."
+  },
+  {
+   "filename": "prep-3_english_2026_paper_الترم-الأول_الجيزة.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2026_الترم-الأول_الجيزة.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الجيزة",
+   "administration": "مديرية التربية والتعليم بالجيزة",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_766.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الجيزة + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     654,
+     714,
+     597,
+     672
+    ],
+    "effective_dpi_a4": [
+     79,
+     86,
+     72,
+     81
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 336473,
+   "notes": "Header: امتحان شهادة إتمام مرحلة التعليم الأساسي، اللغة الانجليزية (D)، الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦. No governorate line on the sheet; الجيزة comes from the article. 4 pages. Page 2 carries a black redaction mark at its top edge, above the questions."
+  }
+ ]
+}

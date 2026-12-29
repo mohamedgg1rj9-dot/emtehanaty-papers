@@ -1,0 +1,129 @@
+{
+ "batch": "sec-2_papers_e",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "prep-2_algebra_2024_paper_الترم-الثاني_المنيا-ملوي.pdf",
+   "_src": "/workspace/arc/out/prep-2_algebra_2024_الترم-الثاني_المنيا-ملوي.pdf",
+   "grade": "prep-2",
+   "subject": "algebra",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "المنيا",
+   "administration": "إدارة ملوي التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_81.html",
+   "source_title": "امتحان الجبر و الإحصاء + نموذج الإجابة للصف الثاني الإعدادي الترم الثاني 2024 إدارة ملوي التعليمية",
+   "confidence": "high",
+   "pages": 1,
+   "resolution": {
+    "source_px_width": [
+     1078
+    ],
+    "effective_dpi_a4": [
+     130
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 211244,
+   "notes": "Header: مديرية التربية والتعليم بالمنيا، إدارة ملوي التعليمية، توجيه الرياضيات، المادة الجبر والاحصاء، الصف الثاني الاعدادي، الزمن ساعتان، امتحان الدور الدراسي الثاني لعام ٢٠٢٣/٢٠٢٤، نموذج صباحي (٢). One page, the whole paper on a single sheet. The article also published a نموذج الإجابة; it was not a separate clean image set."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الجيزة.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الجيزة.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الجيزة",
+   "administration": "إدارة أطفيح التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_959.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى الترم الأول 2024 إدارة أطفيح التعليمية بالجيزة",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     514,
+     1181,
+     1231,
+     1281
+    ],
+    "effective_dpi_a4": [
+     62,
+     143,
+     149,
+     155
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 950212,
+   "notes": "Header: محافظة الجيزة، مديرية التربية والتعليم، إدارة أطفيح التعليمية، توجيه العلوم، امتحان الفصل الدراسي الأول للصف الثاني الثانوي، العام الدراسي ٢٠٢٣/٢٠٢٤ م. 4 pages; two cover pages carry the mark tables, then the questions."
+  },
+  {
+   "filename": "sec-2_biology_2024_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-2_biology_2024_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-2",
+   "subject": "biology",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة شرق المنصورة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_846.html",
+   "source_title": "امتحان الأحياء للصف الثانى الثانوى الترم الأول 2024 إدارة شرق المنصورة التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     667,
+     653,
+     665
+    ],
+    "effective_dpi_a4": [
+     81,
+     79,
+     80
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 212949,
+   "notes": "Header: إدارة شرق المنصورة التعليمية، المادة أحياء، الصف الثاني الثانوي، الزمن ساعتان، إمتحان الفصل الدراسي الأول ٢٠٢٣/٢٠٢٤. 3 pages, clean."
+  },
+  {
+   "filename": "sec-2_math-applied_2024_paper_الترم-الأول_الإسكندرية.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-applied_2024_الترم-الأول_الإسكندرية.pdf",
+   "grade": "sec-2",
+   "subject": "math-applied",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسكندرية",
+   "administration": "إدارة المنتزه أول التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_806.html",
+   "source_title": "امتحان الرياضيات التطبيقية علمي للصف الثانى الثانوى ترم اول 2024 إدارة المنتزه أول التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 446562,
+   "notes": "Header: محافظة الاسكندرية، إدارة المنتزة أول التعليمية، توجيه الرياضيات، امتحان الفصل الدراسي الأول للعام ٢٠٢٣/٢٠٢٤، الصف الثاني الثانوي (علمي)، المادة رياضيات، تطبيقات الرياضيات، الزمن ساعتان ونصف. 3 pages, clean."
+  }
+ ]
+}

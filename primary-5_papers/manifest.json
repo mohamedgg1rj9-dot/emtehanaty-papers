@@ -1,0 +1,127 @@
+{
+ "batch": "primary-5_papers",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "primary-5_math_2025_paper_الترم-الثاني_كفر-الشيخ.pdf",
+   "_src": "/workspace/arc/out/primary-5_math_2025_الترم-الثاني_كفر-الشيخ.pdf",
+   "grade": "primary-5",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "كفر-الشيخ",
+   "administration": "إدارة بلطيم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_74.html",
+   "source_title": "امتحان الرياضيات للصف الخامس الابتدائي الترم الثاني 2025 م إدارة بلطيم التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 323141,
+   "notes": "Header names مديرية التربية والتعليم بكفر الشيخ + إدارة بلطيم: امتحان الفصل الدراسي الثاني 2024/2025، الصف الخامس، نموذج (١)، فترة صباحية. 4 pages = two forms."
+  },
+  {
+   "filename": "primary-5_math_2025_paper_الترم-الثاني_الإسكندرية.pdf",
+   "_src": "/workspace/arc/out/primary-5_math_2025_الترم-الثاني_الإسكندرية.pdf",
+   "grade": "primary-5",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الإسكندرية",
+   "administration": "إدارة العجمي التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_63.html",
+   "source_title": "امتحان الرياضيات للصف الخامس الابتدائي الترم الثاني 2025 م إدارة العجمي التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 171590,
+   "notes": "Header names محافظة الإسكندرية + إدارة العجمي: امتحان مادة الرياضيات الصف الخامس الفصل الدراسي الثاني 2024/2025، نموذج (أ)."
+  },
+  {
+   "filename": "primary-5_arabic_2024_paper_الترم-الأول_السويس.pdf",
+   "_src": "/workspace/arc/out/primary-5_arabic_2024_الترم-الأول_السويس.pdf",
+   "grade": "primary-5",
+   "subject": "arabic",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "السويس",
+   "administration": "مديرية التربية والتعليم بالسويس",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_691.html",
+   "source_title": "امتحان اللغة العربية للصف الخامس الابتدائى الترم الأول 2024 محافظة السويس",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     719,
+     719
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 268593,
+   "notes": "Header names محافظة السويس + توجيه اللغة العربية: امتحان الفصل الدراسي الأول 2023/2024 للصف الخامس الابتدائي، الامتحان في صفحتين. Clean scan."
+  },
+  {
+   "filename": "primary-5_math_2023_paper_الترم-الأول_الأقصر.pdf",
+   "_src": "/workspace/arc/out/primary-5_math_2023_الترم-الأول_الأقصر.pdf",
+   "grade": "primary-5",
+   "subject": "math",
+   "year": 2023,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الأقصر",
+   "administration": "إدارة الأقصر التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2023/12/blog-post_23.html",
+   "source_title": "امتحان رياضيات شامل + نموذج الاجابة للصف الخامس الابتدائى الترم الاول ادارة الاقصر التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     679,
+     679
+    ],
+    "effective_dpi_a4": [
+     82,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 165384,
+   "notes": "Header: إدارة الأقصر التعليمية + مدرسة وادي الملكات الإبتدائية، امتحان الفصل الدراسي الأول 2022/2023 للصف الخامس الابتدائي، الامتحان ورقتين. School-level sheet; exam year is 2023 although the article was published in December 2023."
+  }
+ ]
+}

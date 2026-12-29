@@ -1,0 +1,102 @@
+{
+ "batch": "sec-2_papers_a",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "sec-2_physics_2026_paper_الترم-الأول_كفر-الشيخ.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2026_الترم-الأول_كفر-الشيخ.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "كفر-الشيخ",
+   "administration": "إدارة فوه التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_325.html",
+   "source_title": "امتحان الفيزياء للصف الثاني الثانوي الترم الأول 2026 إدارة فوه التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     945,
+     945,
+     945,
+     945
+    ],
+    "effective_dpi_a4": [
+     114,
+     114,
+     114,
+     114
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 559105,
+   "notes": "امتحان الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، المادة فيزياء، الصف الثاني الثانوي، مديرية التربية والتعليم بكفر الشيخ، إدارة فوه التعليمية، توجيه العلوم، النموذج A. 4 pages. Page 1 carries a small source-viewer badge and a navigation arrow at the top corners, decorative only, no question covered."
+  },
+  {
+   "filename": "sec-2_physics_2026_paper_الترم-الأول_الإسكندرية.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2026_الترم-الأول_الإسكندرية.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسكندرية",
+   "administration": "إدارة منتزه أول التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_30.html",
+   "source_title": "امتحان الفيزياء للصف الثاني الثانوي الترم الأول 2026 إدارة منتزه أول التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1349,
+     1372
+    ],
+    "effective_dpi_a4": [
+     163,
+     166
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 608333,
+   "notes": "محافظة الإسكندرية، إدارة منتزه أول التعليمية، توجيه العلوم، اختبار الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، الصف الثاني الثانوي، فيزياء، نموذج (ج)، الزمن ساعتان. 2 pages, ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "sec-2_physics_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة أجا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_29.html",
+   "source_title": "امتحان الفيزياء للصف الثاني الثانوي الترم الأول 2026 إدارة أجا بمحافظة الدقهلية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1170,
+     1170,
+     1170,
+     1170
+    ],
+    "effective_dpi_a4": [
+     142,
+     142,
+     142,
+     142
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 465939,
+   "notes": "محافظة الدقهلية، مديرية التربية والتعليم، إدارة أجا التعليمية، توجيه الفيزياء، امتحان الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، الصف الثاني الثانوي، المادة فيزياء. 4 pages. Each page carries the CamScanner watermark of the source scan at a bottom corner, outside the questions."
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "batch": "prep_papers_e",
+ "built_at": "2026-12-29",
+ "count": 7,
+ "items": [
+  {
+   "filename": "prep-1_math_2025_paper_الترم-الثاني_المنوفية-بركة-السبع.pdf",
+   "_src": "/workspace/arc/out/prep-1_math_2025_الترم-الثاني_المنوفية-بركة-السبع.pdf",
+   "grade": "prep-1",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "المنوفية",
+   "administration": "إدارة بركة السبع التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/07/2025_12.html",
+   "source_title": "امتحان الرياضيات للصف الأول الإعدادي الفصل الدراسي الثاني 2025 م إدارة بركة السبع بالمنوفية",
+   "confidence": "high",
+   "pages": 6,
+   "resolution": {
+    "source_px_width": [
+     828,
+     963,
+     963,
+     927,
+     963,
+     963
+    ],
+    "effective_dpi_a4": [
+     100,
+     116,
+     116,
+     112,
+     116,
+     116
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 817363,
+   "notes": "Header: محافظة المنوفية، إدارة بركة السبع التعليمية، توجيه الرياضيات، المادة رياضيات، الصف الأول الإعدادي، الزمن ساعتان، نموذج (١)، اختبار آخر العام مايو ٢٠٢٥. 6 pages; some are graph and answer pages that belong to the paper. A school emblem repeats on the pages."
+  },
+  {
+   "filename": "prep-1_math_2025_paper_الترم-الثاني_البحر-الأحمر-الغردقة.pdf",
+   "_src": "/workspace/arc/out/prep-1_math_2025_الترم-الثاني_البحر-الأحمر-الغردقة.pdf",
+   "grade": "prep-1",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "البحر الأحمر",
+   "administration": "إدارة الغردقة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_67.html",
+   "source_title": "امتحان الرياضيات للصف الأول الإعدادي الفصل الدراسي الثاني 2025 م إدارة الغردقة التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     664,
+     667
+    ],
+    "effective_dpi_a4": [
+     80,
+     81
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 141296,
+   "notes": "Header: إدارة الغردقة التعليمية، توجيه الرياضيات، امتحان مادة الرياضيات للصف الأول الإعدادي الفصل الدراسي الثاني للعام ٢٠٢٤-٢٠٢٥، الورقة الأولى، نموذج (١)، الأحد ٢٥/٥/٢٠٢٥. Photographs of the printed paper rather than a scan; readable but page 2 is faint."
+  },
+  {
+   "filename": "prep-2_math_2026_paper_الترم-الأول_المنوفية-شبين-الكوم.pdf",
+   "_src": "/workspace/arc/out/prep-2_math_2026_الترم-الأول_المنوفية-شبين-الكوم.pdf",
+   "grade": "prep-2",
+   "subject": "math",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنوفية",
+   "administration": "إدارة شبين الكوم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_885.html",
+   "source_title": "امتحان الرياضيات للصف الثاني الإعدادي الفصل الدراسي الأول 2026 إدارة شبين الكوم التعليمية",
+   "confidence": "high",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     762,
+     752,
+     768,
+     768,
+     754
+    ],
+    "effective_dpi_a4": [
+     92,
+     91,
+     93,
+     93,
+     91
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 561535,
+   "notes": "Header: محافظة المنوفية، إدارة شبين الكوم التعليمية، توجيه الرياضيات، اختبار نصف العام للفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، الصف الثاني الإعدادي، المادة الرياضيات، الزمن ساعتان، نموذج (١). 5 pages; the article carries more than one form of the same exam, so the questions repeat in a different order across the file."
+  },
+  {
+   "filename": "prep-2_science_2025_paper_الترم-الثاني_دمياط-الروضة.pdf",
+   "_src": "/workspace/arc/out/prep-2_science_2025_الترم-الثاني_دمياط-الروضة.pdf",
+   "grade": "prep-2",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "دمياط",
+   "administration": "إدارة الروضة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_23.html",
+   "source_title": "امتحان العلوم + نموذج الإجابة للصف الثاني الإعدادي الترم الثاني 2025 إدارة الروضة التعليمية بدمياط",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 188675,
+   "notes": "Header: مديرية التربية والتعليم بدمياط، إدارة الروضة التعليمية، توجيه العلوم، اختبار نهاية الفصل الدراسي الثاني للعام ٢٠٢٤/٢٠٢٥، الدور الأول مايو ٢٠٢٥، المادة علوم، الصف الثاني الإعدادي، الزمن ساعتان. 2 pages. The article also publishes a نموذج الإجابة; it was not a separate clean image set, so the file is the paper only."
+  },
+  {
+   "filename": "prep-2_english_2025_paper_الترم-الأول_أسيوط-ديروط.pdf",
+   "_src": "/workspace/arc/out/prep-2_english_2025_الترم-الأول_أسيوط-ديروط.pdf",
+   "grade": "prep-2",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "إدارة ديروط التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_20.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الثاني الإعدادي الترم الأول 2025 إدارة ديروط التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     898,
+     912
+    ],
+    "effective_dpi_a4": [
+     109,
+     110
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 252172,
+   "notes": "Header: Assiut Governorate، Dairut Educational Directorate، English Language Orientation، English First Term Exam 2025، Time allowed 2 hours، امتحان اللغة الانجليزية للصف الثاني الاعدادي الفصل الدراسي الأول ٢٠٢٤/٢٠٢٥. 2 pages, clean."
+  },
+  {
+   "filename": "prep-2_science_2024_paper_الترم-الأول_بني-سويف-ببا.pdf",
+   "_src": "/workspace/arc/out/prep-2_science_2024_الترم-الأول_بني-سويف-ببا.pdf",
+   "grade": "prep-2",
+   "subject": "science",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "بني سويف",
+   "administration": "إدارة ببا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_70.html",
+   "source_title": "امتحان العلوم للصف الثانى الاعدادى الترم الاول 2024 إدارة ببا التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1093,
+     1083
+    ],
+    "effective_dpi_a4": [
+     132,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 530573,
+   "notes": "Header: إدارة ببا التعليمية، توجيه العلوم، نموذج رقم (٥)، إمتحان الفصل الدراسي الأول للعام الدراسي ٢٠٢٣-٢٠٢٤، المادة علوم، الصف الثاني الإعدادي، الزمن ساعتان. 2 pages. Other forms of the same exam exist."
+  },
+  {
+   "filename": "prep-2_science_2025_paper_الترم-الثاني_سوهاج.pdf",
+   "_src": "/workspace/arc/out/prep-2_science_2025_الترم-الثاني_سوهاج.pdf",
+   "grade": "prep-2",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "سوهاج",
+   "administration": "إدارة سوهاج التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_63.html",
+   "source_title": "امتحان العلوم للصف الثاني الإعدادي الفصل الدراسي الثاني 2025 إدارة سوهاج التعليمية",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 209255,
+   "notes": "Header: محافظة سوهاج، إدارة سوهاج التعليمية، توجيه العلوم، امتحان مادة العلوم، الفصل الدراسي الثاني ٢٠٢٥، الصف الثاني الإعدادي، الزمن ساعتان، نموذج (١). Photographs of the printed paper, slightly curved and soft; readable at native size."
+  }
+ ]
+}

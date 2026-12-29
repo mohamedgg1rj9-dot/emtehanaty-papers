@@ -1,0 +1,133 @@
+{
+ "batch": "sec-2_papers_maths",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "sec-2_math-applied_2026_paper_الترم-الأول_الشرقية.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-applied_2026_الترم-الأول_الشرقية.pdf",
+   "grade": "sec-2",
+   "subject": "math-applied",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الشرقية",
+   "administration": "إدارة أبو حماد التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_76.html",
+   "source_title": "امتحان الرياضيات التطبيقية للصف الثاني الثانوي علمي الترم الأول 2026 إدارة ابو حماد التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 491314,
+   "notes": "محافظة الشرقية، إدارة أبو حماد التعليمية، توجيه الرياضيات، إمتحان الفصل الدراسي الأول للعام الدراسي ٢٠٢٥-٢٠٢٦، المادة تطبيقات الرياضيات، الصف الثاني الثانوي، الزمن ساعتان، نموذج A. 3 pages; page 2 is the (أ) answer-grid sheet that belongs to the paper."
+  },
+  {
+   "filename": "sec-2_math-applied_2026_paper_الترم-الأول_الغربية.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-applied_2026_الترم-الأول_الغربية.pdf",
+   "grade": "sec-2",
+   "subject": "math-applied",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الغربية",
+   "administration": "إدارة غرب طنطا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_45.html",
+   "source_title": "امتحان الرياضيات التطبيقية للصف الثاني الثانوي علمي الترم الأول 2026 إدارة غرب طنطا التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 382925,
+   "notes": "إدارة غرب طنطا التعليمية، توجيه الرياضيات، امتحان الفصل الدراسي الأول يناير ٢٠٢٦، المادة تطبيقات الرياضيات للصف الثاني الثانوي، نموذج (أ). 3 pages, clean. A faint source-site watermark runs diagonally across the pages; it does not cover any question."
+  },
+  {
+   "filename": "sec-2_math-pure_2026_paper_الترم-الأول_المنوفية.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-pure_2026_الترم-الأول_المنوفية.pdf",
+   "grade": "sec-2",
+   "subject": "math-pure",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنوفية",
+   "administration": "إدارة شبين الكوم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_37.html",
+   "source_title": "امتحان الرياضيات البحتة للصف الثاني الثانوي علمي الترم الأول 2026 إدارة شبين الكوم التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     687,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     83,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 613151,
+   "notes": "إدارة شبين الكوم التعليمية، توجيه الرياضيات، المرحلة الثانوية، المادة الرياضيات البحتة، الصف الثاني الثانوي العلمي، اختبار نصف العام دور يناير ٢٠٢٦ م، نموذج ١، الزمن ساعتان. 4 pages; pages 2 and 4 are the graph/blank answer sheets that belong to the paper."
+  },
+  {
+   "filename": "sec-2_math-pure_2026_paper_الترم-الأول_سوهاج.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-pure_2026_الترم-الأول_سوهاج.pdf",
+   "grade": "sec-2",
+   "subject": "math-pure",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "سوهاج",
+   "administration": "إدارة طهطا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_21.html",
+   "source_title": "امتحان الرياضيات البحتة للصف الثاني الثانوي علمي الترم الأول 2026 إدارة طهطا التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     720,
+     719,
+     719
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 245879,
+   "notes": "إدارة طهطا التعليمية، توجيه الرياضيات، الصف الثاني الثانوي العلمي، المادة الرياضيات البحتة، امتحان الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦ م، نموذج (أ)، الزمن ساعتان. 3 pages, clean."
+  }
+ ]
+}

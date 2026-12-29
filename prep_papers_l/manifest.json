@@ -1,0 +1,162 @@
+{
+ "batch": "prep_papers_l",
+ "built_at": "2026-12-29",
+ "count": 5,
+ "items": [
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_الأقصر.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_الأقصر.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الأقصر",
+   "administration": "مديرية التربية والتعليم بالأقصر",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_92.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الأقصر للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1091,
+     1071,
+     990
+    ],
+    "effective_dpi_a4": [
+     132,
+     130,
+     120
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 515181,
+   "notes": "Header: محافظة الأقصر، مديرية التربية والتعليم، امتحان شهادة الإعدادية بمرحلة التعليم الأساسي، الفصل الدراسي الأول ٢٠٢٤/٢٠٢٥، اللغة الإنجليزية، الزمن ساعتان. 3 pages, printed only."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_الإسماعيلية.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_الإسماعيلية.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الإسماعيلية",
+   "administration": "Ismailia Directorate of Education",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_36.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الإسماعيلية للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 556662,
+   "notes": "Header: Ismailia Governorate, Directorate of Education, Basic Education Certificate Examination, First Term 2024/2025, English, Time: 2 hours. 2 pages, printed only."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_كفر-الشيخ.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_كفر-الشيخ.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "كفر الشيخ",
+   "administration": "مديرية التربية والتعليم بكفر الشيخ",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_37.html",
+   "source_title": "امتحان اللغة الإنجليزية + نموذج الإجابة الرسمي محافظة كفر الشيخ للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     585,
+     585,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     71,
+     71,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 187471,
+   "notes": "Header: محافظة كفر الشيخ، مديرية التربية والتعليم، امتحان الفصل الدراسي الأول ٢٠٢٤-٢٠٢٥، اللغة الإنجليزية، نموذج (أ). The article also carried a handwritten answer model; the file keeps only the paper's 2 pages."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_الفيوم.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_الفيوم.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الفيوم",
+   "administration": "Fayoum Education Directorate",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_86.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الفيوم + نموذج الإجابة للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     827,
+     714
+    ],
+    "effective_dpi_a4": [
+     100,
+     86
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 328679,
+   "notes": "Header: Fayoum Governorate, Education Directorate, 3rd Year Preparatory Certificate Examination, 1st Term January 2025, English Language. 2 pages. A hand holding the sheet shows at the left edge of page 1, outside the printed area."
+  },
+  {
+   "filename": "prep-3_english_2025_paper_الترم-الأول_أسوان.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2025_الترم-الأول_أسوان.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسوان",
+   "administration": "مديرية التربية والتعليم بأسوان",
+   "source_url": "https://www.ta3lemkonline.com/2025/01/2025_59.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة أسوان للصف الثالث الإعدادي الفصل الدراسي الأول 2025 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 358961,
+   "notes": "Header: اللغة الإنجليزية، إعدادية عامة، الفصل الدراسي الأول ٢٠٢٦. No governorate line on the sheet; أسوان comes from the article. 4 pages, printed only."
+  }
+ ]
+}

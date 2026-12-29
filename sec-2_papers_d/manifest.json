@@ -1,0 +1,104 @@
+{
+ "batch": "sec-2_papers_d",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "sec-2_math-applied_2024_paper_الترم-الأول_القاهرة.pdf",
+   "_src": "/workspace/arc/out/sec-2_math-applied_2024_الترم-الأول_القاهرة.pdf",
+   "grade": "sec-2",
+   "subject": "math-applied",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "القاهرة",
+   "administration": "إدارة حلوان التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/02/2024_20.html",
+   "source_title": "امتحان الرياضيات التطبيقية للصف الثانى الثانوى ترم اول 2024 ادارة حلوان التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1448,
+     1448,
+     1448,
+     1448
+    ],
+    "effective_dpi_a4": [
+     175,
+     175,
+     175,
+     175
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 718839,
+   "notes": "Header: محافظة القاهرة، إدارة حلوان التعليمية، توجيه الرياضيات، امتحان الفصل الدراسي الأول ٢٠٢٣/٢٠٢٤، الصف الثاني الثانوي علمي، المادة تطبيقات رياضيات، الزمن ساعتان ونصف. 4 pages, ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "sec-2_physics_2024_paper_الترم-الثاني_البحيرة.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2024_الترم-الثاني_البحيرة.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "البحيرة",
+   "administration": "إدارة أبو المطامير التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_61.html",
+   "source_title": "امتحان الفيزياء للصف الثانى الثانوى الترم الثانى 2024 ادارة ابو المطامير التعليمية",
+   "confidence": "high",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     1061,
+     1061,
+     1080,
+     1080,
+     1080
+    ],
+    "effective_dpi_a4": [
+     128,
+     128,
+     131,
+     131,
+     131
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 548670,
+   "notes": "Header: مديرية التربية والتعليم بالبحيرة، ادارة أبو المطامير التعليمية، توجيه الفيزياء، امتحان الفصل الدراسي الثاني ٢٠٢٤ م، الصف الثاني الثانوي، المادة الفيزياء. 5 pages: two cover pages with the mark tables, then the question pages."
+  },
+  {
+   "filename": "sec-2_physics_2024_paper_الترم-الأول_الغربية.pdf",
+   "_src": "/workspace/arc/out/sec-2_physics_2024_الترم-الأول_الغربية.pdf",
+   "grade": "sec-2",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الغربية",
+   "administration": "إدارة شرق المحلة الكبرى التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_566.html",
+   "source_title": "امتحان الفيزياء للصف الثانى الثانوى الترم الاول 2024 إدارة شرق المحلة الكبرى التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     678,
+     675
+    ],
+    "effective_dpi_a4": [
+     82,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 223921,
+   "notes": "CORRECTED, replaces the one-page file of the same name in sec-2_papers_c. Header: مديرية التربية والتعليم بالغربية، ادارة شرق المحلة الكبرى التعليمية، توجيه العلوم (الفيزياء)، اختبار الفصل الدراسى الاول، الصف الثاني (منازل وباقي التابعين)، الزمن ساعتان. The full paper is 2 pages; page 2 carries questions 13-20 and ends with انتهت الأسئلة. I had cut it to page 1 by mistake, believing page 2 was a model answer. There is no answer model in this article."
+  }
+ ]
+}

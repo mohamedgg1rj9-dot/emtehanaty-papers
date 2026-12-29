@@ -1,0 +1,73 @@
+{
+ "batch": "prep_papers_n",
+ "built_at": "2026-12-29",
+ "count": 2,
+ "items": [
+  {
+   "filename": "primary-6_science_2026_paper_الترم-الأول_القاهرة-المرج.pdf",
+   "_src": "/workspace/arc/out/primary-6_science_2026_الترم-الأول_القاهرة-المرج.pdf",
+   "grade": "primary-6",
+   "subject": "science",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "القاهرة",
+   "administration": "إدارة المرج التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_34.html",
+   "source_title": "امتحان العلوم للصف السادس الابتدائي الترم الأول 2026 إدارة المرج التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     952,
+     1092,
+     999
+    ],
+    "effective_dpi_a4": [
+     115,
+     132,
+     121
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 515502,
+   "notes": "Header on every page: محافظة القاهرة، إدارة المرج التعليمية، توجيه العلوم، امتحان الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦، الصف السادس، الزمن ساعة ونصف. The three pages are the three printed models (نموذج ١، ٢، ٣) of the same exam, each a separate variant; they are kept together in one file. All printed, no handwriting."
+  },
+  {
+   "filename": "prep-3_arabic_2026_paper_الترم-الثاني_أبناؤنا-في-الخارج.pdf",
+   "_src": "/workspace/arc/out/prep-3_arabic_2026_الترم-الثاني_أبناؤنا-في-الخارج.pdf",
+   "grade": "prep-3",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "أبناؤنا-في-الخارج",
+   "administration": "امتحان أبناؤنا في الخارج",
+   "source_url": "https://www.ta3lemkonline.com/2026/06/2026_0640606249.html",
+   "source_title": "امتحان اللغة العربية أبناؤنا فى الخارج للصف الثالث الإعدادي الترم الثاني 2026 م",
+   "confidence": "medium",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     1125,
+     1125,
+     682,
+     1125,
+     680
+    ],
+    "effective_dpi_a4": [
+     136,
+     136,
+     82,
+     136,
+     82
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 468344,
+   "notes": "Header on every page: ٣٠٠٠ (أ)، اللغة العربية، الفصل الدراسي الثاني ٢٠٢٦. This is the exam for Egyptian students abroad, so there is no governorate or administration; the grade is not printed on the sheet and comes from the article. 5 pages, printed only. The governorate slot in the filename carries أبناؤنا-في-الخارج, which is not a governorate; flagging in case the site should treat it differently."
+  }
+ ]
+}

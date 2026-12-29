@@ -1,0 +1,145 @@
+{
+ "batch": "sec-1_papers_b",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "sec-1_science_2026_paper_الترم-الأول_البحيرة-أبو-المطامير.pdf",
+   "_src": "/workspace/arc/out/sec-1_science_2026_الترم-الأول_البحيرة-أبو-المطامير.pdf",
+   "grade": "sec-1",
+   "subject": "science",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "البحيرة",
+   "administration": "إدارة أبو المطامير التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_62.html",
+   "source_title": "امتحان العلوم المتكاملة نموذج أ + الإجابات للصف الأول الثانوي الترم الأول 2026 إدارة ابو المطامير التعليمية بالبحيرة",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1432,
+     1080,
+     1080,
+     1457
+    ],
+    "effective_dpi_a4": [
+     173,
+     131,
+     131,
+     176
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 931882,
+   "notes": "Header: محافظة البحيرة، إدارة ابو المطامير التعليمية، توجيه العلوم، اختبار الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦، نموذج (أ)، الصف الأول الثانوي، علوم متكاملة، الأسئلة في ٣ صفحات + الغلاف. Filed under science (العلوم المتكاملة). A second article carries the same exam as نموذج (ج); same paper, other form, so it was not shipped as a separate file."
+  },
+  {
+   "filename": "sec-1_arabic_2026_paper_الترم-الأول_المنيا.pdf",
+   "_src": "/workspace/arc/out/sec-1_arabic_2026_الترم-الأول_المنيا.pdf",
+   "grade": "sec-1",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنيا",
+   "administration": "إدارة مطاي التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_61.html",
+   "source_title": "امتحان اللغة العربية + نموذج الإجابة للصف الأول الثانوي الترم الأول 2026  إدارة مطاي التعليمية بمحافظة المنيا",
+   "confidence": "high",
+   "pages": 6,
+   "resolution": {
+    "source_px_width": [
+     1448,
+     1448,
+     1448,
+     1448,
+     1448,
+     1448
+    ],
+    "effective_dpi_a4": [
+     175,
+     175,
+     175,
+     175,
+     175,
+     175
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1609420,
+   "notes": "Header: وزارة التربية والتعليم، مديرية التربية والتعليم بمحافظة المنيا، إدارة مطاي التعليمية، امتحان الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦، الصف الأول الثانوي 'خدمات', اللغة العربية، نموذج (ج)، التاريخ ٢٠٢٦/١/١٠. Note the vocational خدمات track in the header."
+  },
+  {
+   "filename": "sec-1_arabic_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-1_arabic_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-1",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة السنبلاوين التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_11.html",
+   "source_title": "امتحان اللغة العربية + نموذج الإجابة الرسمي للصف الأول الثانوي الترم الأول 2026 إدارة السنبلاوين التعليمية",
+   "confidence": "high",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     1448,
+     1448,
+     1448,
+     1448,
+     1448
+    ],
+    "effective_dpi_a4": [
+     175,
+     175,
+     175,
+     175,
+     175
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1416875,
+   "notes": "Header: وزارة التربية والتعليم بالدقهلية، إدارة السنبلاوين التعليمية، توجيه التربية الإسلامية واللغة العربية، امتحان الفصل الدراسي الأول يناير ٢٠٢٦، الصف الأول الثانوي (عام وخدمات)، النموذج (٣)، ٢٠٢٦/١/١٠."
+  },
+  {
+   "filename": "sec-1_math_2025_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-1_math_2025_الترم-الأول_الدقهلية.pdf",
+   "grade": "sec-1",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "إدارة أجا التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2025.html",
+   "source_title": "امتحان الرياضيات للصف الأول الثانوي الفصل الدراسي الأول 2025 إدارة أجا التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     2381,
+     2381,
+     2381,
+     2381
+    ],
+    "effective_dpi_a4": [
+     288,
+     288,
+     288,
+     288
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1193680,
+   "notes": "Header: إدارة أجا التعليمية، امتحان الفصل الدراسي الأول ٢٠٢٤/٢٠٢٥، المادة رياضيات (أ)، الصف الأول الثانوي، الزمن ثلاث ساعات، يُسمح باستخدام الحاسبة. Same administration as the 2026 الدقهلية paper already delivered, different year."
+  }
+ ]
+}

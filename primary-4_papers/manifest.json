@@ -1,0 +1,307 @@
+{
+ "batch": "primary-4_papers",
+ "built_at": "2026-12-29",
+ "count": 10,
+ "items": [
+  {
+   "filename": "primary-4_english_2025_paper_الترم-الثاني_الإسكندرية.pdf",
+   "_src": "/workspace/arc/out/primary-4_english_2025_الترم-الثاني_الإسكندرية.pdf",
+   "grade": "primary-4",
+   "subject": "english",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الإسكندرية",
+   "administration": "إدارة شرق التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_20.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الرابع الابتدائي الترم الثاني 2025 إدارة شرق بالإسكندرية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     667,
+     658
+    ],
+    "effective_dpi_a4": [
+     81,
+     80
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 205664,
+   "notes": "Header names محافظة الإسكندرية + إدارة شرق: امتحان الفصل الدراسي الثاني 2024/2025، الصف الرابع، الفترة الصباحية، form (B)."
+  },
+  {
+   "filename": "primary-4_math_2025_paper_الترم-الثاني_كفر-الشيخ.pdf",
+   "_src": "/workspace/arc/out/primary-4_math_2025_الترم-الثاني_كفر-الشيخ.pdf",
+   "grade": "primary-4",
+   "subject": "math",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "كفر-الشيخ",
+   "administration": "إدارة بلطيم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/06/2025_79.html",
+   "source_title": "امتحان الرياضيات للصف الرابع الابتدائي الترم الثاني 2025 م إدارة بلطيم التعليمية",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 354199,
+   "notes": "Header names مديرية التربية والتعليم بكفر الشيخ + إدارة بلطيم: امتحان الفصل الدراسي الثاني 2024/2025، الصف الرابع، نموذج (١). 4 pages = two forms."
+  },
+  {
+   "filename": "primary-4_science_2025_paper_الترم-الثاني_القليوبية-غرب-شبرا-الخيمة.pdf",
+   "_src": "/workspace/arc/out/primary-4_science_2025_الترم-الثاني_القليوبية-غرب-شبرا-الخيمة.pdf",
+   "grade": "primary-4",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "القليوبية",
+   "administration": "إدارة غرب شبرا الخيمة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_13.html",
+   "source_title": "امتحان العلوم للصف الرابع الابتدائي الفصل الدراسي الثاني 2025 إدارة غرب شبرا الخيمة التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     662,
+     720
+    ],
+    "effective_dpi_a4": [
+     80,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 151783,
+   "notes": "Header names محافظة القليوبية + إدارة غرب شبرا الخيمة: امتحان الفصل الدراسي الثاني 2024/2025، الصف الرابع، نموذج (١). One of three separate القليوبية papers for this key."
+  },
+  {
+   "filename": "primary-4_science_2025_paper_الترم-الثاني_القليوبية-بنها.pdf",
+   "_src": "/workspace/arc/out/primary-4_science_2025_الترم-الثاني_القليوبية-بنها.pdf",
+   "grade": "primary-4",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "القليوبية",
+   "administration": "إدارة بنها التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_90.html",
+   "source_title": "امتحان العلوم للصف الرابع الابتدائي الفصل الدراسي الثاني 2025 إدارة بنها التعليمية",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     611,
+     595,
+     612
+    ],
+    "effective_dpi_a4": [
+     74,
+     72,
+     74
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 212780,
+   "notes": "Header: إدارة بنها التعليمية، المرحلة الإبتدائية، امتحان الفصل الدراسي الثاني 2024/2025، الصف الرابع، العلوم، نموذج (١). Governorate is not printed on this sheet; بنها is the capital of القليوبية and the article names the governorate."
+  },
+  {
+   "filename": "primary-4_science_2025_paper_الترم-الثاني_القليوبية-شبين-القناطر.pdf",
+   "_src": "/workspace/arc/out/primary-4_science_2025_الترم-الثاني_القليوبية-شبين-القناطر.pdf",
+   "grade": "primary-4",
+   "subject": "science",
+   "year": 2025,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "القليوبية",
+   "administration": "إدارة شبين القناطر التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2025/05/2025_43.html",
+   "source_title": "امتحان العلوم للصف الرابع الابتدائي الفصل الدراسي الثاني 2025  إدارة شبين القناطر التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 202602,
+   "notes": "Header names محافظة القليوبية + إدارة شبين القناطر: امتحان الفصل الدراسي الثاني آخر العام الدور الأول ٢٠٢٥، الصف الرابع، نموذج (أ)."
+  },
+  {
+   "filename": "primary-4_english_2024_paper_الترم-الثاني_المنيا.pdf",
+   "_src": "/workspace/arc/out/primary-4_english_2024_الترم-الثاني_المنيا.pdf",
+   "grade": "primary-4",
+   "subject": "english",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "المنيا",
+   "administration": "إدارة مغاغة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_93.html",
+   "source_title": "امتحان اللغة الإنجليزية للصف الرابع الابتدائي الترم الثاني مايو 2024 إدارة مغاغة التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     743,
+     743
+    ],
+    "effective_dpi_a4": [
+     90,
+     90
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 368944,
+   "notes": "SCHOOL-LEVEL: header names محافظة المنيا + إدارة مغاغة + مدرسة شارونة التجريبية الابتدائية الجديدة، امتحان الفصل الدراسي الثاني (مايو 2024)، الصف الرابع."
+  },
+  {
+   "filename": "primary-4_math_2023_paper_الترم-الثاني_السويس.pdf",
+   "_src": "/workspace/arc/out/primary-4_math_2023_الترم-الثاني_السويس.pdf",
+   "grade": "primary-4",
+   "subject": "math",
+   "year": 2023,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "السويس",
+   "administration": "مديرية التربية والتعليم بالسويس",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2023_4.html",
+   "source_title": "امتحان الرياضيات بمحافظة السويس للصف الرابع الإبتدائي الترم الثاني 2023 م",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     720,
+     718,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 212950,
+   "notes": "Header names محافظة السويس: امتحان الفصل الدراسي الثاني (آخر العام) 2022-2023، الصف الرابع، الأسئلة في ثلاث ورقات. Exam year 2023 though published in 2024."
+  },
+  {
+   "filename": "primary-4_english_2024_paper_الترم-الأول_الأقصر.pdf",
+   "_src": "/workspace/arc/out/primary-4_english_2024_الترم-الأول_الأقصر.pdf",
+   "grade": "primary-4",
+   "subject": "english",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الأقصر",
+   "administration": "إدارة الأقصر التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_333.html",
+   "source_title": "امتحان اللغة الانجليزية للصف الرابع الابتدائى الترم الأول 2024 محافظة الأقصر",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1241,
+     1241
+    ],
+    "effective_dpi_a4": [
+     150,
+     150
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 608292,
+   "notes": "SCHOOL-LEVEL: header names محافظة الأقصر + إدارة الأقصر + مدرسة وادي الملكات الإبتدائية، امتحان الفصل الدراسي الأول 2023/2024، الصف الرابع."
+  },
+  {
+   "filename": "primary-4_english_2024_paper_الترم-الأول_المنيا-بني-مزار.pdf",
+   "_src": "/workspace/arc/out/primary-4_english_2024_الترم-الأول_المنيا-بني-مزار.pdf",
+   "grade": "primary-4",
+   "subject": "english",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنيا",
+   "administration": "إدارة بني مزار التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_56.html",
+   "source_title": "امتحان اللغة الانجليزية للصف الرابع الابتدائى الترم الاول 2024 ادارة بني مزار التعليمية",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     1449,
+     1449
+    ],
+    "effective_dpi_a4": [
+     175,
+     175
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 502697,
+   "notes": "Header names محافظة المنيا + إدارة بني مزار + توجيه اللغة الانجليزية: امتحان الصف الرابع الابتدائي، الفصل الدراسي الأول 2023/2024، الدرجة 30."
+  },
+  {
+   "filename": "primary-4_english_2024_paper_الترم-الأول_المنيا-مغاغة.pdf",
+   "_src": "/workspace/arc/out/primary-4_english_2024_الترم-الأول_المنيا-مغاغة.pdf",
+   "grade": "primary-4",
+   "subject": "english",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "المنيا",
+   "administration": "إدارة مغاغة التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/01/2024_74.html",
+   "source_title": "امتحان اللغة الانجليزية للصف الرابع الابتدائى الترم الأول 2024 إدارة مغاغة التعليمية",
+   "confidence": "medium",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     641,
+     639
+    ],
+    "effective_dpi_a4": [
+     78,
+     77
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 218769,
+   "notes": "SCHOOL-LEVEL: header names محافظة المنيا + ادارة مغاغة + مدرسة شارونة التجريبية الابتدائية، امتحان الفصل الدراسي الأول لمادة اللغة الانجليزية (يناير 2024)، الصف الرابع. Second المنيا paper for this key, hence the administration segment."
+  }
+ ]
+}

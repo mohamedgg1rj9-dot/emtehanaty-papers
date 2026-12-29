@@ -1,0 +1,143 @@
+{
+ "batch": "prep_papers_j",
+ "built_at": "2026-12-29",
+ "count": 4,
+ "items": [
+  {
+   "filename": "prep-3_english_2026_paper_الترم-الأول_الفيوم.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2026_الترم-الأول_الفيوم.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الفيوم",
+   "administration": "مديرية التربية والتعليم بالفيوم",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_333.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة الفيوم للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 391118,
+   "notes": "Header on every page: امتحان شهادة إتمام مرحلة التعليم الأساسي / الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦ م / اللغة الإنجليزية / نموذج (أ). No governorate line on the sheet; الفيوم comes from the article. 4 pages, ends with the last question."
+  },
+  {
+   "filename": "prep-3_arabic_2026_paper_الترم-الأول_البحيرة.pdf",
+   "_src": "/workspace/arc/out/prep-3_arabic_2026_الترم-الأول_البحيرة.pdf",
+   "grade": "prep-3",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "البحيرة",
+   "administration": "مديرية التربية والتعليم بالبحيرة",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_566.html",
+   "source_title": "امتحان اللغة العربية محافظة البحيرة + نموذج الإجابة الرسمي للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 6,
+   "resolution": {
+    "source_px_width": [
+     920,
+     836,
+     1048,
+     1164,
+     1176,
+     1156
+    ],
+    "effective_dpi_a4": [
+     111,
+     101,
+     127,
+     141,
+     142,
+     140
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 656090,
+   "notes": "Header names محافظة البحيرة and مديرية التربية والتعليم, امتحان الصف الثالث الإعدادي العام, الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦, المادة اللغة العربية. 6 pages, ends with انتهت الأسئلة. The article's official answer model is not part of the file."
+  },
+  {
+   "filename": "prep-3_arabic_2026_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-3_arabic_2026_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-3",
+   "subject": "arabic",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "مديرية التربية والتعليم بأسيوط",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_121.html",
+   "source_title": "امتحان اللغة العربية محافظة أسيوط + نموذج الإجابة الرسمي للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1635,
+     1466,
+     1430,
+     1482
+    ],
+    "effective_dpi_a4": [
+     198,
+     177,
+     173,
+     179
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1073213,
+   "notes": "Header: امتحان اللغة العربية والخط والإملاء لشهادة إتمام الدراسة لمرحلة التعليم الأساسي (الإعدادية العامة), الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦ م, (ب). No governorate line on the sheet; أسيوط comes from the article. 4 pages, ends with انتهت الأسئلة."
+  },
+  {
+   "filename": "prep-3_algebra_2026_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-3_algebra_2026_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-3",
+   "subject": "algebra",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "مديرية التربية والتعليم بأسيوط",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_441.html",
+   "source_title": "امتحان الجبر و الإحصاء محافظة أسيوط للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1488,
+     1389,
+     1467,
+     1551
+    ],
+    "effective_dpi_a4": [
+     180,
+     168,
+     177,
+     188
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 833808,
+   "notes": "Header: امتحان الجبر والإحصاء لشهادة إتمام الدراسة بمرحلة التعليم الأساسي (الإعدادية العامة), الفصل الدراسي الأول ٢٠٢٥-٢٠٢٦ م, نموذج (ج). No governorate line on the sheet; أسيوط comes from the article. 4 pages, ends with انتهت الأسئلة."
+  }
+ ]
+}

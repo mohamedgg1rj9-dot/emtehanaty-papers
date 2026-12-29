@@ -1,0 +1,104 @@
+{
+ "batch": "sec-1_papers_c",
+ "built_at": "2026-12-29",
+ "count": 3,
+ "items": [
+  {
+   "filename": "sec-1_algebra_2024_paper_الترم-الثاني_الجيزة.pdf",
+   "_src": "/workspace/arc/out/sec-1_algebra_2024_الترم-الثاني_الجيزة.pdf",
+   "grade": "sec-1",
+   "subject": "algebra",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الجيزة",
+   "administration": "إدارة الهرم التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/06/2024_6.html",
+   "source_title": "امتحان الجبر و الإحصاء للصف الأول الثانوي الترم الثاني 2024 إدارة الهرم التعليمية",
+   "confidence": "medium",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     794,
+     794,
+     794
+    ],
+    "effective_dpi_a4": [
+     96,
+     96,
+     96
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 388467,
+   "notes": "Header: الرياضيات، إدارة الهرم التعليمية ٢٠٢٤ م، الصف الأول الثانوي، then المجموعة الأولى: الجبر. The header carries no term line, so the term comes from the article; administration, subject, grade and year are all on the sheet. 3 pages, clean."
+  },
+  {
+   "filename": "sec-1_english_2024_paper_الترم-الثاني_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-1_english_2024_الترم-الثاني_الدقهلية.pdf",
+   "grade": "sec-1",
+   "subject": "english",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الدقهلية",
+   "administration": "إدارة دكرنس التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_72.html",
+   "source_title": "امتحان اللغة الانجليزية + نموذج الاجابة للصف الاول الثانوى الترم الثاني 2024 إدارة دكرنس التعليمية",
+   "confidence": "high",
+   "pages": 5,
+   "resolution": {
+    "source_px_width": [
+     1080,
+     1080,
+     1080,
+     1080,
+     693
+    ],
+    "effective_dpi_a4": [
+     131,
+     131,
+     131,
+     131,
+     84
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 803103,
+   "notes": "Header in English and Arabic: Dakahlia Governorate, Dekernes Educational Directorate, English Supervision, English Lang. Exam 1st Year 2023/2024, Second Term, Time allowed 2½ hours. 5 pages, clean. The article's answer-model pages were not published as images."
+  },
+  {
+   "filename": "sec-1_physics_2024_paper_الترم-الثاني_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/sec-1_physics_2024_الترم-الثاني_الدقهلية.pdf",
+   "grade": "sec-1",
+   "subject": "physics",
+   "year": 2024,
+   "kind": "paper",
+   "session": "الترم-الثاني",
+   "governorate": "الدقهلية",
+   "administration": "إدارة شربين التعليمية",
+   "source_url": "https://www.ta3lemkonline.com/2024/05/2024_62.html",
+   "source_title": "امتحان الفيزياء للصف الاول الثانوي الفصل الدراسي الثاني 2024 إدارة شربين التعليمية",
+   "confidence": "high",
+   "pages": 3,
+   "resolution": {
+    "source_px_width": [
+     1420,
+     1420,
+     1420
+    ],
+    "effective_dpi_a4": [
+     172,
+     172,
+     172
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 654009,
+   "notes": "Header: اختبار فيزياء الصف الاول الثانوي، الفصل الدراسي الثاني ٢٠٢٣/٢٠٢٤، إدارة شربين التعليمية. 3 pages, clean."
+  }
+ ]
+}

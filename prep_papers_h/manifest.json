@@ -1,0 +1,201 @@
+{
+ "batch": "prep_papers_h",
+ "built_at": "2026-12-29",
+ "count": 6,
+ "items": [
+  {
+   "filename": "prep-3_geometry_2026_paper_الترم-الأول_سوهاج.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2026_الترم-الأول_سوهاج.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "سوهاج",
+   "administration": "مديرية التربية والتعليم بسوهاج",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_537.html",
+   "source_title": "امتحان الهندسة محافظة سوهاج للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 2,
+   "resolution": {
+    "source_px_width": [
+     926,
+     964
+    ],
+    "effective_dpi_a4": [
+     112,
+     117
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 319780,
+   "notes": "Header: محافظة سوهاج، مديرية التربية والتعليم، امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي العام (الفصل الدراسي الأول ٢٠٢٦)، المادة هندسة تحليلية وحساب مثلثات، الزمن ساعتان، نموذج (ج). 2 pages."
+  },
+  {
+   "filename": "prep-3_geometry_2026_paper_الترم-الأول_القليوبية.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2026_الترم-الأول_القليوبية.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "القليوبية",
+   "administration": "مديرية التربية والتعليم بالقليوبية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_634.html",
+   "source_title": "امتحان الهندسة محافظة القليوبية + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     782,
+     747,
+     777,
+     787
+    ],
+    "effective_dpi_a4": [
+     95,
+     90,
+     94,
+     95
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 365979,
+   "notes": "Header: محافظة القليوبية، امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي (نصف العام) ٢٠٢٥/٢٠٢٦، الصفحة الأولى. 4 pages, clean. The article also carries a proposed answer model; it was not used."
+  },
+  {
+   "filename": "prep-3_geometry_2026_paper_الترم-الأول_الدقهلية.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2026_الترم-الأول_الدقهلية.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الدقهلية",
+   "administration": "مديرية التربية والتعليم بالدقهلية",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_266.html",
+   "source_title": "امتحان هندسة محافظة الدقهلية للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1178,
+     1178,
+     1178,
+     1178
+    ],
+    "effective_dpi_a4": [
+     142,
+     142,
+     142,
+     142
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 544324,
+   "notes": "Header: امتحان شهادة إتمام الدراسة لمرحلة التعليم الأساسي (الصف الثالث الإعدادي)، مادة الهندسة وحساب المثلثات، الفصل الدراسي الأول يناير ٢٠٢٦، نموذج (أ). No governorate line on the sheet; الدقهلية comes from the article. 4 pages, clean."
+  },
+  {
+   "filename": "prep-3_geometry_2026_paper_الترم-الأول_الأقصر.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2026_الترم-الأول_الأقصر.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "الأقصر",
+   "administration": "مديرية التربية والتعليم بالأقصر",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_117.html",
+   "source_title": "امتحان الهندسة محافظة الأقصر + نموذج إجابة مقترح للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     720,
+     720,
+     720,
+     720
+    ],
+    "effective_dpi_a4": [
+     87,
+     87,
+     87,
+     87
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 328744,
+   "notes": "Header: امتحان شهادة إتمام الدراسة بمرحلة التعليم الأساسي (الهندسة)، الفصل الدراسي الأول ٢٠٢٥/٢٠٢٦. No governorate line on the sheet; الأقصر comes from the article. 4 pages, clean."
+  },
+  {
+   "filename": "prep-3_geometry_2026_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-3_geometry_2026_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-3",
+   "subject": "geometry",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "مديرية التربية والتعليم بأسيوط",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_108.html",
+   "source_title": "امتحان الهندسة محافظة أسيوط للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "medium",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1606,
+     1591,
+     1635,
+     1578
+    ],
+    "effective_dpi_a4": [
+     194,
+     192,
+     198,
+     191
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 937655,
+   "notes": "Header: امتحان حساب مثلثات وهندسة تحليلية لشهادة إتمام الدراسة بمرحلة التعليم الأساسي (الإعدادية العامة)، الفصل الدراسي الأول عام ٢٠٢٥-٢٠٢٦ م، نموذج (د). No governorate line on the sheet. Four pages; small black scan artefacts sit at the page edges, none of them over a question."
+  },
+  {
+   "filename": "prep-3_english_2026_paper_الترم-الأول_أسيوط.pdf",
+   "_src": "/workspace/arc/out/prep-3_english_2026_الترم-الأول_أسيوط.pdf",
+   "grade": "prep-3",
+   "subject": "english",
+   "year": 2026,
+   "kind": "paper",
+   "session": "الترم-الأول",
+   "governorate": "أسيوط",
+   "administration": "مديرية التربية والتعليم بأسيوط",
+   "source_url": "https://www.ta3lemkonline.com/2026/01/2026_528.html",
+   "source_title": "امتحان اللغة الإنجليزية محافظة أسيوط للصف الثالث الإعدادي الفصل الدراسي الأول 2026 م",
+   "confidence": "high",
+   "pages": 4,
+   "resolution": {
+    "source_px_width": [
+     1475,
+     1582,
+     1439,
+     1426
+    ],
+    "effective_dpi_a4": [
+     178,
+     191,
+     174,
+     172
+    ],
+    "note": "native resolution of source images, never upscaled"
+   },
+   "provenance": "assembly of article page images (no single-file original PDF)",
+   "byte_size": 1087032,
+   "notes": "Header: Assiut Governorate، Assiut Educational Zone، Preparatory Certificate Examination، First Term Exam 2025/2026، Subject English، Model B، Time 2 hours. 4 pages. A private tutor's name and logo sit at the bottom of pages 2-4, in the footer, covering no question; noted per the margin-logo rule."
+  }
+ ]
+}
